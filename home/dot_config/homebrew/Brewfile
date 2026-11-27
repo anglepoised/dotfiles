@@ -86,8 +86,6 @@ cask "figma"
 cask "firefox"
 # Web browser
 cask "firefox@developer-edition"
-# GIT client
-cask "fork"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Web browser
