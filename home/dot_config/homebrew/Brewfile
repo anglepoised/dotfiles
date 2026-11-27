@@ -128,8 +128,6 @@ cask "pika"
 cask "qlmarkdown"
 # Thumbnails, static previews, cover art and metadata for video files
 cask "quicklook-video"
-# Imaging utility to install operating systems to a microSD card
-cask "raspberry-pi-imager"
 # Window snapping tool
 cask "rectangle-pro"
 # Instant messaging application focusing on security
