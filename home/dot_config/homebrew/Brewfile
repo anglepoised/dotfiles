@@ -110,8 +110,6 @@ cask "keepingyouawake"
 cask "malwarebytes"
 # Previewer for Markdown, MultiMarkdown and other text markup languages
 cask "marked-app"
-# Multi-platform web browser
-cask "microsoft-edge"
 # Native app email client for Gmail
 cask "mimestream"
 # Sandbox construction video game
