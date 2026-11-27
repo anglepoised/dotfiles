@@ -104,8 +104,6 @@ cask "heroic"
 cask "iina"
 # Tool to optimise images to a smaller size
 cask "imageoptim"
-# Tool to scan a website checking for broken links
-cask "integrity"
 # Tool to prevent the system from going into sleep mode
 cask "keepingyouawake"
 # Scan and remove malware, spyware, and viruses
